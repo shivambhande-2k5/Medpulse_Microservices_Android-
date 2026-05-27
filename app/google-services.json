@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "678136428691",
+    "project_id": "medpulsespringboot-fb6fc",
+    "storage_bucket": "medpulsespringboot-fb6fc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:678136428691:android:4120fb27b9e736470eb566",
+        "android_client_info": {
+          "package_name": "com.shivam.medpulsespringboot"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "678136428691-tad78v33sa5jd2ujc8ms8i79et9kvfl1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.shivam.medpulsespringboot",
+            "certificate_hash": "e86efd0fe33e6a24c70d84d002d6aa8a390e2d51"
+          }
+        },
+        {
+          "client_id": "678136428691-rs5e2iqtsvsg4t09745u7hbkarhndree.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6FWXxKKJMFFSKIEl4MWGaw96T92aBMG4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "678136428691-rs5e2iqtsvsg4t09745u7hbkarhndree.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
